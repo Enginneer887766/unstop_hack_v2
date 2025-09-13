@@ -1,0 +1,173 @@
+:root {
+  --primary: 142 69% 58%;
+  --primary-foreground: 355 7% 97%;
+  --secondary: 142 11% 91%;
+  --secondary-foreground: 142 10% 9%;
+  --muted: 142 10% 95%;
+  --muted-foreground: 142 4% 46%;
+  --accent: 142 11% 91%;
+  --accent-foreground: 142 10% 9%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 355 7% 97%;
+  --border: 142 12% 88%;
+  --input: 142 12% 88%;
+  --ring: 142 69% 58%;
+  --chart-1: 142 69% 58%;
+  --chart-2: 173 58% 39%;
+  --chart-3: 197 37% 24%;
+  --chart-4: 43 74% 66%;
+  --chart-5: 27 87% 67%;
+  --radius: 0.5rem;
+}
+
+.bg-background {
+  background-color: hsl(0 0% 100%);
+}
+.bg-card {
+  background-color: hsl(0 0% 100%);
+}
+.bg-muted {
+  background-color: hsl(var(--muted));
+}
+.text-foreground {
+  color: hsl(240 10% 3.9%);
+}
+.text-muted-foreground {
+  color: hsl(var(--muted-foreground));
+}
+.text-primary {
+  color: hsl(var(--primary));
+}
+.bg-primary {
+  background-color: hsl(var(--primary));
+}
+.text-primary-foreground {
+  color: hsl(var(--primary-foreground));
+}
+.border {
+  border-color: hsl(var(--border));
+}
+.text-chart-1 {
+  color: hsl(var(--chart-1));
+}
+.text-chart-2 {
+  color: hsl(var(--chart-2));
+}
+.text-chart-3 {
+  color: hsl(var(--chart-3));
+}
+.text-chart-4 {
+  color: hsl(var(--chart-4));
+}
+.text-chart-5 {
+  color: hsl(var(--chart-5));
+}
+.bg-green-100 {
+  background-color: rgb(220 252 231);
+}
+.text-green-800 {
+  color: rgb(22 101 52);
+}
+.text-green-600 {
+  color: rgb(22 163 74);
+}
+.bg-chart-3 {
+  background-color: hsl(var(--chart-3));
+}
+.bg-chart-4 {
+  background-color: hsl(var(--chart-4));
+}
+.bg-chart-1 {
+  background-color: hsl(var(--chart-1));
+}
+
+.card {
+  background-color: hsl(0 0% 100%);
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  padding: 0.5rem 1rem;
+}
+
+.btn-primary:hover {
+  background-color: hsl(var(--primary) / 0.9);
+}
+
+.btn-outline {
+  border: 1px solid hsl(var(--border));
+  background-color: transparent;
+  color: hsl(var(--foreground));
+  padding: 0.5rem 1rem;
+}
+
+.btn-outline:hover {
+  background-color: hsl(var(--accent));
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-secondary {
+  background-color: hsl(var(--secondary));
+  color: hsl(var(--secondary-foreground));
+}
+
+.badge-outline {
+  border: 1px solid hsl(var(--border));
+  background-color: transparent;
+}
+
+.sidebar-active {
+  background-color: hsl(var(--accent));
+  color: hsl(var(--accent-foreground));
+}
+
+.floating-chat {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.floating-chat:hover {
+  background-color: hsl(var(--primary) / 0.9);
+  transform: scale(1.05);
+}
